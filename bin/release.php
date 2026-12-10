@@ -12,7 +12,7 @@ declare(strict_types=1);
  * file that was distributed with this source code.
  */
 
-$version = '1.4.1';
+$version = '1.4.2';
 $message = 'ready for symfony 8.2';
 
 echo "Running phpstan:\n";

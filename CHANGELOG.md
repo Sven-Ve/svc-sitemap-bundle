@@ -70,3 +70,8 @@
 ## Version 1.4.1
 *Thu, 10 Dec 2026 19:24:08 +0000*
 - ready for symfony 8.2
+
+
+## Version 1.4.2
+*Thu, 10 Dec 2026 19:24:25 +0000*
+- ready for symfony 8.2
