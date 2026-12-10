@@ -45,7 +45,6 @@ final class SvcSitemapTestingKernel extends Kernel
         $container->loadFromExtension('framework', $config);
     }
 
-    /** @phpstan-ignore method.unused */
     private function configureRoutes(RoutingConfigurator $routes): void
     {
         $routes->import(__DIR__ . '/config/routes/routes.yaml')->prefix('/test/');

@@ -96,18 +96,14 @@ final class CreateXML
             $document->createElementNS($xmlns['sitemap'], 'urlset')
         );
 
-        // explict namespace definition
-        /* @phpstan-ignore method.notFound */
         $urlset->setAttributeNS(
             $xmlns['xmlns'],
             'xmlns:xsi',
             $xmlns['xsi']
         );
-        /* @phpstan-ignore method.notFound */
         $urlset->setAttribute('xsi:schemaLocation', $xmlns['xsi:schemaLocation']);
 
         if ($translationEnabled) {
-            /* @phpstan-ignore method.notFound */
             $urlset->setAttribute('xmlns:xhtml', $xmlns['xmlns:xhtml']);
         }
 

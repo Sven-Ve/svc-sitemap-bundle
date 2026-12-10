@@ -16,7 +16,7 @@ namespace Svc\SitemapBundle\Sitemap;
 use Svc\SitemapBundle\Event\AddDynamicRoutesEvent;
 use Svc\SitemapBundle\Exception\CannotWriteSitemapXML;
 use Svc\SitemapBundle\Service\FileUtils;
-use Symfony\Component\EventDispatcher\EventDispatcherInterface;
+use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\Filesystem\Filesystem;
 
 /**

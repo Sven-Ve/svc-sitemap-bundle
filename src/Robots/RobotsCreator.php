@@ -16,7 +16,7 @@ namespace Svc\SitemapBundle\Robots;
 use Svc\SitemapBundle\Event\AddRobotsTxtEvent;
 use Svc\SitemapBundle\Exception\CannotWriteSitemapXML;
 use Svc\SitemapBundle\Exception\RobotsFilenameMissing;
-use Symfony\Component\EventDispatcher\EventDispatcherInterface;
+use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\Filesystem\Filesystem;
 
 /**

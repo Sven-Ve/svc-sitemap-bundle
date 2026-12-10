@@ -12,8 +12,8 @@ declare(strict_types=1);
  * file that was distributed with this source code.
  */
 
-$version = '1.4.0';
-$message = 'Enhance SvcSitemapBundle with security audit and architectural documentation, Updated license year to 2026';
+$version = '1.4.1';
+$message = 'ready for symfony 8.2';
 
 echo "Running phpstan:\n";
 system('composer run-script phpstan', $res);

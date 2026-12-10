@@ -80,7 +80,7 @@ class RouteParserTest extends TestCase
         yield [['changefreq' => ChangeFreq::WEEKLY], null, 'weekly', null];
         yield [['lastmod' => '2012-01-01 00:00:00'], new \DateTimeImmutable('2012-01-01 00:00:00'), null, null];
 
-        return;
+
     }
 
     /**

@@ -10,10 +10,11 @@
         }
     ],
     "require": {
-        "php": "^8",
+        "php": "^8.2",
         "symfony/console": "^6.0 | ^7.0 | ^8 ",
         "symfony/framework-bundle": "^6.0 | ^7.0 | ^8 ",
-        "symfony/yaml": "^6.0 | ^7.0 | ^8 "
+        "symfony/yaml": "^6.0 | ^7.0 | ^8 ",
+        "symfony/event-dispatcher-contracts": "^3"
     },
     "autoload": {
         "psr-4": {
@@ -27,7 +28,7 @@
     },
     "require-dev": {
         "phpstan/phpstan": "^2.1",
-        "phpunit/phpunit": "^12.4"
+        "phpunit/phpunit": "^13"
     },
     "scripts": {
         "test": "vendor/bin/phpunit --testdox",

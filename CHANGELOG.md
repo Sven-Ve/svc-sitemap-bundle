@@ -65,3 +65,8 @@
 ## Version 1.4.0
 *Fri, 30 Jan 2026 19:58:51 +0000*
 - Enhance SvcSitemapBundle with security audit and architectural documentation, Updated license year to 2026
+
+
+## Version 1.4.1
+*Thu, 10 Dec 2026 19:24:08 +0000*
+- ready for symfony 8.2
